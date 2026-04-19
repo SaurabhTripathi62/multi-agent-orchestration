@@ -1,0 +1,53 @@
+{
+  "report_id": "Q3-2024-AUDIT",
+  "period": "Q3 2024",
+  "department": "Operations",
+  "total_items": 5,
+  "line_items": [
+    {
+      "id": 1,
+      "description": "Cloud infrastructure — AWS",
+      "amount": 2400,
+      "vendor": "Amazon Web Services",
+      "receipt": true,
+      "category": "Technology"
+    },
+    {
+      "id": 2,
+      "description": "Executive team offsite",
+      "amount": 4200,
+      "vendor": "Marriott Hotels",
+      "receipt": true,
+      "category": "Travel"
+    },
+    {
+      "id": 3,
+      "description": "Software licenses",
+      "amount": 1800,
+      "vendor": "Microsoft",
+      "receipt": false,
+      "category": "Technology"
+    },
+    {
+      "id": 4,
+      "description": "Marketing materials",
+      "amount": 950,
+      "vendor": "PrintCo Solutions",
+      "receipt": true,
+      "category": "Marketing"
+    },
+    {
+      "id": 5,
+      "description": "Consulting services",
+      "amount": 5500,
+      "vendor": "TechAdvisors LLC",
+      "receipt": true,
+      "category": "Professional Services"
+    }
+  ],
+  "policy_rules": {
+    "max_single_expense": 3000,
+    "receipt_required_above": 500,
+    "approved_vendors": ["Amazon Web Services", "Microsoft", "Google", "Marriott Hotels"]
+  }
+}
